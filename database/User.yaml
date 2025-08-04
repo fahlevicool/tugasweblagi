@@ -1,0 +1,28 @@
+anggota:
+  - id: anggota1
+    nama: "Shomeru"
+    hobi: "game n music"
+    caption: "Life is like a game, just have fun"
+    foto: "images/fahlevi.jpeg"
+    Motto: "hidup itu seperti sungai, kadang ada aja tai yang lewat"
+
+  - id: anggota2
+    nama: "Hafi Badali"
+    hobi: "Bermain Game"
+    caption: "Pantang menyerah!"
+    foto: "images/hafi.jpeg"
+    Motto: "Jangan malu dengan kegagalanmu, belajarlah darinya dan mulai lagi."
+
+  - id: anggota3
+    nama: "Alfan Kamil"
+    hobi: "Maklar"
+    caption: "Suka berinteraksi dengan orang baru dan menjaga kestabilan keuangan."
+    foto: "images/alfan.jpeg"
+    Motto: "biarkan mereka ber asumsi, hiduplah sesuai keinginanmu sendiri"
+    
+  - id: anggota4
+    nama: "Antong Handayani"
+    hobi: "Badminton"
+    caption: "Kemenangan adalah hasil dari kerja keras."
+    foto: "images/antong.jpeg"
+    Motto: "Jadikan setiap hari lebih baik dari sebelumnya."
